@@ -1,0 +1,11 @@
+# 基本依赖
+numpy
+pandas
+
+# 可视化依赖（阶段5使用）
+matplotlib
+seaborn
+
+# SUMO Python API
+# 注意：sumolib 和 traci 是SUMO安装时自带的，不需要通过pip安装
+# 确保SUMO的bin目录在系统PATH中

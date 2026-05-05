@@ -1,0 +1,46 @@
+# Python
+*.pyc
+__pycache__/
+*.egg-info/
+*.pyo
+
+# SUMO generated files
+*.net.xml
+*.rou.xml
+*.sumocfg
+*.osm.xml
+*.osm.pbf
+
+# Simulation output
+output/
+**/output/
+
+# Large JSON metadata
+*_lane_data.json
+*_signal_data.json
+*_coordination_data.json
+
+# CSV data
+*.csv
+
+# Temp/scratch files
+*.tmp
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.trae/
+.idea/
+.vscode/
+
+# Generated reports
+comparison_report.json

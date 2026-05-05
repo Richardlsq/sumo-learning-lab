@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+  <edge id="N_in" from="north" to="center" numLanes="4" speed="60" spreadType="center"/>
+  <edge id="S_in" from="south" to="center" numLanes="4" speed="60" spreadType="center"/>
+  <edge id="E_in" from="east" to="center" numLanes="2" speed="40" spreadType="center"/>
+  <edge id="W_in" from="west" to="center" numLanes="2" speed="40" spreadType="center"/>
+  <edge id="N_out" from="center" to="north" numLanes="4" speed="60" spreadType="center"/>
+  <edge id="S_out" from="center" to="south" numLanes="4" speed="60" spreadType="center"/>
+  <edge id="E_out" from="center" to="east" numLanes="2" speed="40" spreadType="center"/>
+  <edge id="W_out" from="center" to="west" numLanes="2" speed="40" spreadType="center"/>
+  <edge id="N_ext" from="north2" to="north" numLanes="4" speed="60" spreadType="center"/>
+  <edge id="S_ext" from="south2" to="south" numLanes="4" speed="60" spreadType="center"/>
+  <edge id="E_ext" from="east2" to="east" numLanes="2" speed="40" spreadType="center"/>
+  <edge id="W_ext" from="west2" to="west" numLanes="2" speed="40" spreadType="center"/>
+</edges>

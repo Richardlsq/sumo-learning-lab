@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<connections>
+  <connection from="N_in" to="S_out" fromLane="1" toLane="1" dir="s" state="o"/>
+  <connection from="N_in" to="S_out" fromLane="3" toLane="3" dir="s" state="o"/>
+  <connection from="N_in" to="S_out" fromLane="4" toLane="4" dir="s" state="o"/>
+  <connection from="N_in" to="W_out" fromLane="1" toLane="1" dir="r" state="o"/>
+  <connection from="N_in" to="W_out" fromLane="2" toLane="2" dir="r" state="o"/>
+  <connection from="N_in" to="E_out" fromLane="1" toLane="1" dir="l" state="o"/>
+  <connection from="N_in" to="E_out" fromLane="5" toLane="3" dir="l" state="o"/>
+  <connection from="S_in" to="N_out" fromLane="1" toLane="1" dir="s" state="o"/>
+  <connection from="S_in" to="N_out" fromLane="3" toLane="3" dir="s" state="o"/>
+  <connection from="S_in" to="N_out" fromLane="4" toLane="4" dir="s" state="o"/>
+  <connection from="S_in" to="E_out" fromLane="1" toLane="1" dir="r" state="o"/>
+  <connection from="S_in" to="E_out" fromLane="2" toLane="2" dir="r" state="o"/>
+  <connection from="S_in" to="W_out" fromLane="1" toLane="1" dir="l" state="o"/>
+  <connection from="S_in" to="W_out" fromLane="5" toLane="3" dir="l" state="o"/>
+  <connection from="E_in" to="W_out" fromLane="1" toLane="1" dir="s" state="o"/>
+  <connection from="E_in" to="W_out" fromLane="2" toLane="2" dir="s" state="o"/>
+  <connection from="E_in" to="W_out" fromLane="3" toLane="3" dir="s" state="o"/>
+  <connection from="E_in" to="N_out" fromLane="1" toLane="1" dir="r" state="o"/>
+  <connection from="E_in" to="N_out" fromLane="2" toLane="2" dir="r" state="o"/>
+  <connection from="E_in" to="N_out" fromLane="2" toLane="3" dir="r" state="o"/>
+  <connection from="E_in" to="S_out" fromLane="1" toLane="1" dir="l" state="o"/>
+  <connection from="E_in" to="S_out" fromLane="3" toLane="5" dir="l" state="o"/>
+  <connection from="W_in" to="E_out" fromLane="1" toLane="1" dir="s" state="o"/>
+  <connection from="W_in" to="E_out" fromLane="2" toLane="2" dir="s" state="o"/>
+  <connection from="W_in" to="E_out" fromLane="3" toLane="3" dir="s" state="o"/>
+  <connection from="W_in" to="S_out" fromLane="1" toLane="1" dir="r" state="o"/>
+  <connection from="W_in" to="S_out" fromLane="2" toLane="2" dir="r" state="o"/>
+  <connection from="W_in" to="S_out" fromLane="2" toLane="3" dir="r" state="o"/>
+  <connection from="W_in" to="N_out" fromLane="1" toLane="1" dir="l" state="o"/>
+  <connection from="W_in" to="N_out" fromLane="3" toLane="5" dir="l" state="o"/>
+</connections>

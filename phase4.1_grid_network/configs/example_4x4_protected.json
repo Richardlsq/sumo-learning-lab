@@ -1,0 +1,33 @@
+{
+  "grid": {
+    "rows": 4,
+    "cols": 4,
+    "cell_width": 350,
+    "cell_height": 350
+  },
+  "road_hierarchy": {
+    "row_types": ["arterial", "collector", "collector", "arterial"],
+    "col_types": ["arterial", "collector", "collector", "arterial"]
+  },
+  "simulation": {
+    "duration": 3600,
+    "step_length": 1.0,
+    "vph": 800,
+    "ped_vph": 300
+  },
+  "signal": {
+    "green_time": 30,
+    "yellow_time": 3,
+    "left_green_time": 12,
+    "use_protected_left": true,
+    "offset_fraction": 0.2
+  },
+  "vehicle_ratios": {
+    "car": 0.45,
+    "truck_small": 0.15,
+    "truck_medium": 0.08,
+    "bus": 0.07,
+    "bicycle": 0.12,
+    "ebike": 0.13
+  }
+}

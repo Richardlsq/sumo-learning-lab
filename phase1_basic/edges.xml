@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/edges_file.xsd">
+    <edge id="edge1" from="node1" to="node2" priority="1" numLanes="1" speed="30"/>
+    <edge id="edge2" from="node2" to="node1" priority="1" numLanes="1" speed="30"/>
+</edges>

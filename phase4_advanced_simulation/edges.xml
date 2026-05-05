@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <edge id="main1" from="node1" to="node2" lanes="2" speed="50"/>
+    <edge id="main2" from="node2" to="node3" lanes="2" speed="50"/>
+    <edge id="main3" from="node3" to="node4" lanes="2" speed="50"/>
+    <edge id="main4" from="node4" to="node5" lanes="2" speed="50"/>
+    <edge id="main5" from="node5" to="node1" lanes="2" speed="50"/>
+    <edge id="main1_rev" from="node2" to="node1" lanes="2" speed="50"/>
+    <edge id="main2_rev" from="node3" to="node2" lanes="2" speed="50"/>
+    <edge id="main3_rev" from="node4" to="node3" lanes="2" speed="50"/>
+    <edge id="main4_rev" from="node5" to="node4" lanes="2" speed="50"/>
+    <edge id="main5_rev" from="node1" to="node5" lanes="2" speed="50"/>
+</edges>
